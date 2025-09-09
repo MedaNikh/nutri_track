@@ -1,0 +1,158 @@
+/* General Page Layout */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2193b0;
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h2 {
+  margin: 0;
+}
+
+header button {
+  background: white;
+  color: #2193b0;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header button:hover {
+  background: #f0f0f0;
+}
+
+/* Main Content Layout */
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+/* Section Cards */
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+section h3 {
+  margin-top: 0;
+  color: #2193b0;
+  margin-bottom: 15px;
+}
+
+/* Profile Inputs */
+#profile input {
+  display: block;
+  margin-bottom: 10px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#profile button {
+  background: #2193b0;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#profile button:hover {
+  background: #176d82;
+}
+
+/* Diet Plan */
+#diet-plan p {
+  background: #eaf6f9;
+  padding: 12px;
+  border-radius: 8px;
+  color: #333;
+}
+
+/* Meal Tracker */
+#meal-tracker input {
+  margin: 5px 0;
+  padding: 10px;
+  width: calc(50% - 12px);
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#meal-tracker button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #2193b0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#meal-tracker button:hover {
+  background: #176d82;
+}
+
+#meal-list {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+#meal-list li {
+  background: #f0f8fa;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* Tips Section */
+#tips p {
+  font-style: italic;
+  background: #f9f9f9;
+  padding: 12px;
+  border-left: 4px solid #2193b0;
+  border-radius: 6px;
+}
+
+#tips button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #2193b0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#tips button:hover {
+  background: #176d82;
+}
+
+/* Progress Chart */
+#progress canvas {
+  max-width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  border: 1px solid #ddd;
+}

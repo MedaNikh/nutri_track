@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NutriTrack - Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  
+</head>
+<body>
+  <header>
+    <h2>NutriTrack Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <main>
+    <section id="profile">
+      <h3>Profile</h3>
+      <input type="number" id="weight" placeholder="Weight (kg)">
+      <input type="number" id="height" placeholder="Height (cm)">
+      <button onclick="saveProfile()">Save Profile</button>
+    </section>
+
+    <section id="diet-plan">
+      <h3>Diet Plan</h3>
+      <p id="plan-output">Select goal to generate diet plan</p>
+      <button onclick="generateDietPlan()">Generate Plan</button>
+    </section>
+
+    <section id="meal-tracker">
+      <h3>Meal Tracker</h3>
+      <input type="text" id="meal" placeholder="Meal name">
+      <input type="number" id="calories" placeholder="Calories">
+      <button onclick="addMeal()">Add Meal</button>
+      <ul id="meal-list"></ul>
+    </section>
+
+    <section id="tips">
+      <h3>Nutrition Tip</h3>
+      <p id="tip"></p>
+      <button onclick="showTip()">New Tip</button>
+    </section>
+
+    <section id="progress">
+      <h3>Progress</h3>
+      <canvas id="progressChart" width="400" height="200"></canvas>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

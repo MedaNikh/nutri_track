@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NutriTrack - Register</title>
+  <link rel="stylesheet" href="register.css">
+</head>
+<body>
+  <div class="register-container">
+    <h1 class="app-title">🥗 NutriTrack</h1>
+    <p class="tagline">Create your free account</p>
+
+    <form onsubmit="registerUser(); return false;">
+      <!-- Username -->
+      <div class="input-group">
+        <label for="reg-username">Username</label>
+        <input type="text" id="reg-username" placeholder="Enter username" required>
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label for="reg-password">Password</label>
+        <input type="password" id="reg-password" placeholder="Enter password" required>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-group">
+        <label for="reg-confirm">Confirm Password</label>
+        <input type="password" id="reg-confirm" placeholder="Confirm password" required>
+      </div>
+
+      <button type="submit" class="register-btn">Register</button>
+    </form>
+
+    <p class="login-text">Already have an account? <a href="index.html">Login here</a></p>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>
